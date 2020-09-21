@@ -1,4 +1,4 @@
-# Zonky Embedded Database 2.0 Release Notes
+# Embedded Database 2.0 Release Notes
 
 ## Upgrading from Embedded Database 1.x
 
