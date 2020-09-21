@@ -68,6 +68,7 @@ It is because in MySQL, `database` is only synonymous with `schema`,
 which makes it hard to implement database prefetching.
 Template databases are also not supported,
 and cannot be easily emulated because MySQL does not support fast binary backups.
+So you may notice some performance degradation compared to other database providers.
 
 ### MariaDB database support
 
@@ -78,6 +79,7 @@ It is because in MariaDB, `database` is only synonymous with `schema`,
 which makes it hard to implement database prefetching.
 Template databases are also not supported,
 and cannot be easily emulated because MariaDB does not support fast binary backups.
+So you may notice some performance degradation compared to other database providers.
 
 ### Configuration properties
 
