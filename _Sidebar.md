@@ -1,6 +1,6 @@
 # Pages
 
-**[Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)**
+**[Home](https://github.com/zonkyio/embedded-database-spring-test/wiki/Home)**
 
 ## Release Notes
 
