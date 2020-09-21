@@ -53,32 +53,38 @@ because they include extra optimizations.
 ### Microsoft SQL Server support
 
 This release includes support for Microsoft SQL Server.
+
 The associated database provider supports all available features
 such as template databases and database prefetching.
 But because Microsoft SQL Server supports only a single template database per database instance,
 the template databases are emulated by using backup and restore operations.
+
 However, this should have a minimal effect on the resulting performance.
 
 ### MySQL database support
 
 This release includes support for MySQL database.
+
 The associated database provider supports only basic features
 that are required to work the embedded database properly.
 It is because in MySQL, `database` is only synonymous with `schema`,
 which makes it hard to implement database prefetching.
 Template databases are also not supported,
 and cannot be easily emulated because MySQL does not support fast binary backups.
+
 So you may notice some performance degradation compared to other database providers.
 
 ### MariaDB database support
 
 This release includes support for MariaDB database.
+
 The associated database provider supports only basic features
 that are required to work the embedded database properly.
 It is because in MariaDB, `database` is only synonymous with `schema`,
 which makes it hard to implement database prefetching.
 Template databases are also not supported,
 and cannot be easily emulated because MariaDB does not support fast binary backups.
+
 So you may notice some performance degradation compared to other database providers.
 
 ### Configuration properties
