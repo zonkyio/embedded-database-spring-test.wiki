@@ -23,7 +23,7 @@ dependencies are now optional. That means they are no longer part of the library
 This change should avoid version conflicts between these two dependencies,
 and prevent `FlywayAutoConfiguration` from being enabled in projects that do not use Flyway at all.
 
-### PostgreSQL 11
+### PostgreSQL 11 upgrade
 
 This release upgrades to PostgreSQL 11.9, so please check the compatibility.
 
