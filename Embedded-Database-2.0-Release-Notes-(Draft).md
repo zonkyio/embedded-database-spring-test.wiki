@@ -23,15 +23,15 @@ dependencies are now optional. That means they are no longer part of the library
 This change should avoid version conflicts between these two dependencies,
 and prevent `FlywayAutoConfiguration` from being enabled in projects that do not use Flyway at all.
 
-### PostgreSQL database upgrade
+### PostgreSQL 11
 
-This release upgrades to PostgreSQL 11.9. It is the next major version, so please check compatibility.
+This release upgrades to PostgreSQL 11.9, so please check the compatibility.
 
 ## New and Noteworthy
 
 ### Refresh mode
 
-This feature resets the database to its initial state that existed before the test began.
+This feature allows for reset the database to its initial state that existed before the test began.
 It is based on the use of template databases and does not rely on the rollback of the current transaction,
 so it is possible to save and commit data within the test without any issues.
 
@@ -48,7 +48,7 @@ you may consider using the new [refresh mode](#refresh-mode).
 
 Note that although all tools are supported,
 Flyway and Liquibase provide the best performance
-because they include extra optimizations.
+because the library includes extra optimizations for them.
 
 ### Microsoft SQL Server support
 
@@ -58,38 +58,35 @@ The associated database provider supports all available features
 such as template databases and database prefetching.
 But because Microsoft SQL Server supports only a single template database per database instance,
 the template databases are emulated by using backup and restore operations.
-
-However, this should have a minimal effect on the resulting performance.
+However, this should have a minimal impact on the resulting performance.
 
 ### MySQL database support
 
 This release includes support for MySQL database.
 
-The associated database provider supports only basic features
-that are required to work the embedded database properly.
+**The associated database provider supports only basic features**
+**that are required to work the embedded database properly.**
+**So you may notice some performance degradation compared to other database providers.**
 It is because in MySQL, `database` is only synonymous with `schema`,
 which makes it hard to implement database prefetching.
 Template databases are also not supported,
 and cannot be easily emulated because MySQL does not support fast binary backups.
 
-So you may notice some performance degradation compared to other database providers.
-
 ### MariaDB database support
 
 This release includes support for MariaDB database.
 
-The associated database provider supports only basic features
-that are required to work the embedded database properly.
+**The associated database provider supports only basic features**
+**that are required to work the embedded database properly.**
+**So you may notice some performance degradation compared to other database providers.**
 It is because in MariaDB, `database` is only synonymous with `schema`,
 which makes it hard to implement database prefetching.
 Template databases are also not supported,
 and cannot be easily emulated because MariaDB does not support fast binary backups.
 
-So you may notice some performance degradation compared to other database providers.
-
 ### Configuration properties
 
-The new properties can be used to change the default behavior of the embedded database.
+New properties can be used to change the default behavior of the embedded database.
 
 - `zonky.test.database.type` - The type of embedded database to be initialized when replacing the data source.
 - `zonky.test.database.refresh` - Determines at what stage the embedded database to be refreshed to its initial state.
