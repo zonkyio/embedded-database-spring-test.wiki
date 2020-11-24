@@ -88,8 +88,8 @@ and cannot be easily emulated because MariaDB does not support fast binary backu
 
 New properties can be used to change the default behavior of the embedded database.
 
-- `zonky.test.database.type` - The type of embedded database to be initialized when replacing the data source.
-- `zonky.test.database.refresh` - Determines at what stage the embedded database to be refreshed to its initial state.
+- `zonky.test.database.type` - The type of embedded database to be created when replacing the data source.
+- `zonky.test.database.refresh` - Determines the refresh mode of the embedded database.
 - `zonky.test.database.replace` - Determines what type of existing DataSource beans can be replaced.
 
 ### Miscellaneous
