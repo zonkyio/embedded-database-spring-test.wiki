@@ -38,7 +38,7 @@ so it is possible to save and commit data within the test without any consequenc
 Due to the use of the template databases, the refresh operation can be relatively fast and efficient.
 If database prefetching is used and tuned properly, the refresh operation can take only a few milliseconds.
 
-Note that the refresh mode can be combined with `@FlywayTest` annotation without any negative performance impact.
+Note that the refresh mode can be combined with `@FlywayTest` annotation without any negative impact on performance.
 
 ### Liquibase support
 
