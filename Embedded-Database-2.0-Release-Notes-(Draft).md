@@ -33,7 +33,7 @@ This release upgrades to PostgreSQL 11.9, so please check the compatibility.
 
 This feature allows for reset the database to its initial state that existed before the test began.
 It is based on the use of template databases and does not rely on the rollback of the current transaction,
-so it is possible to save and commit data within the test without any issues.
+so it is possible to save and commit data within the test without any consequences.
 
 Due to the use of the template databases, the refresh operation can be relatively fast and efficient.
 If database prefetching is used and tuned properly, the refresh operation can take only a few milliseconds.
