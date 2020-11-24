@@ -2,7 +2,7 @@
 
 ## Upgrading from Embedded Database 1.x
 
-Packages of some classes may changed, please check your imports.
+Packages of some classes may changed, so please check your imports.
 
 ### Docker is a default provider
 
