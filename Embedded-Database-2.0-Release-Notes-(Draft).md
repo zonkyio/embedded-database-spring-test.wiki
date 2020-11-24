@@ -99,5 +99,6 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - Internal processing has been completely rewritten in order to use AOP concepts.
 - Temporary databases are being released during the build to reduce memory requirements and allow the use of the tmpfs option even on larger projects.
 - The search algorithm on `@FlywayTest` annotation has changed slightly. Now it honors that the annotation is not declared as inherited.
+- The PostgreSQL JDBC Driver is no longer part of the library as a transitive dependency.
 - The `beanName` attribute on `@AutoConfigureTestDatabase` is no longer required when creating a new database.
 - The `zonky.test.database.postgres.zonky-provider.preparer-isolation` property has been removed.
