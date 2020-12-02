@@ -102,4 +102,3 @@ Apart from the changes listed above, there have also been lots of minor tweaks a
 - The PostgreSQL JDBC Driver is no longer part of the library as a transitive dependency.
 - The `beanName` attribute on `@AutoConfigureTestDatabase` is no longer required when creating a new database.
 - The `zonky.test.database.postgres.zonky-provider.preparer-isolation` property has been removed.
-- The `zonky.test.database.prefetching.pipeline-cache-size` property has been renamed to `zonky.test.database.prefetching.pipeline-max-cache-size`.
