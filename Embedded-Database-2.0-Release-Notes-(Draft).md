@@ -32,8 +32,8 @@ This release upgrades to PostgreSQL 11.9, so please check the compatibility.
 ### Refresh mode
 
 This feature allows for reset the database to its initial state that existed before the test began.
-It is based on the use of template databases and does not rely on the rollback of the current transaction,
-so it is possible to save and commit data within the test without any consequences.
+It's based on the use of template databases and does not rely on the rollback of the current transaction,
+so it's possible to save and commit data within the test without any consequences.
 
 Due to the use of the template databases, the refresh operation can be relatively fast and efficient.
 If database prefetching is used and tuned properly, the refresh operation can take only a few milliseconds.
@@ -67,7 +67,7 @@ This release includes support for MySQL database.
 **The associated database provider supports only basic features**
 **that are required to work the embedded database properly.**
 **So you may notice some performance degradation compared to other database providers.**
-It is because in MySQL, `database` is only synonymous with `schema`,
+It's because in MySQL, `database` is only synonymous with `schema`,
 which makes it hard to implement database prefetching.
 Template databases are also not supported,
 and cannot be easily emulated because MySQL does not support fast binary backups.
@@ -79,7 +79,7 @@ This release includes support for MariaDB database.
 **The associated database provider supports only basic features**
 **that are required to work the embedded database properly.**
 **So you may notice some performance degradation compared to other database providers.**
-It is because in MariaDB, `database` is only synonymous with `schema`,
+It's because in MariaDB, `database` is only synonymous with `schema`,
 which makes it hard to implement database prefetching.
 Template databases are also not supported,
 and cannot be easily emulated because MariaDB does not support fast binary backups.
