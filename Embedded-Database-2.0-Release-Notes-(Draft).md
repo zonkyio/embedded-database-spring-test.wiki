@@ -25,7 +25,7 @@ and prevent `FlywayAutoConfiguration` from being enabled in projects that do not
 
 ### PostgreSQL 11 upgrade
 
-This release upgrades to PostgreSQL 11.9, so please check the compatibility.
+This release upgrades to PostgreSQL 11.10, so please check the compatibility.
 
 ## New and Noteworthy
 
